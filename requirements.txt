@@ -2,6 +2,7 @@ streamlit>=1.38
 pandas>=2.1
 requests>=2.31
 openai>=1.55
+anthropic>=2.20
 pydantic>=2.5
 PyMuPDF>=1.24
 pytest>=8.0
